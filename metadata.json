@@ -1,0 +1,6 @@
+{
+  "name": "KARMIK",
+  "description": "An interactive Sanskriti Master Quotes dashboard containing 1000 inspirational, philosophical and scriptural quotes from the Bhagavad Gita, Ramayan, Mahabharat, and others with dynamic notification controls, custom intervals, categorizations, and premium styled UI notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
